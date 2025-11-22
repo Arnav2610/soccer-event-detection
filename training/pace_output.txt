@@ -1,0 +1,217 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-21-2025 20:28:09
+Job ID:    3613466
+User ID:   akumar3000
+Account:   coc
+Job name:  soccer_training
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+Working directory: /storage/ice1/0/7/akumar3000/soccer-event-detection
+Job ID: 3613466
+Node: atl1-1-01-002-8-0
+GPU: 0
+Checking GPU allocation...
+Fri Nov 21 20:28:11 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 575.57.08              Driver Version: 575.57.08      CUDA Version: 12.9     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-32GB           On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   46C    P0             28W /  250W |       0MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+CUDA_VISIBLE_DEVICES: 0
+Virtual environment: /storage/ice1/0/7/akumar3000/soccer-event-detection/venv
+Python path: /storage/ice1/0/7/akumar3000/soccer-event-detection/venv/bin/python
+Checking/installing required packages...
+Verifying installation...
+Python 3.10.10
+PyTorch: 2.7.1+cu118
+CUDA available: True
+CUDA version (compiled): 11.8
+CUDA device count: 1
+CUDA device name: Tesla V100-PCIE-32GB
+CUDA device capability: (7, 0)
+
+============================================================
+Starting training...
+============================================================
+Using device: cuda
+GPU: Tesla V100-PCIE-32GB
+CUDA Version: 11.8
+Loading data...
+Warning: event_0 has 6 frames (required: 11), skipping
+Warning: event_1619 has 6 frames (required: 11), skipping
+Warning: event_866 has 6 frames (required: 11), skipping
+
+Processed 3337 events, skipped 3 events
+
+✓ Successfully loaded data:
+  X shape: (3337, 11, 72, 128, 2)
+  y shape: (3337,)
+  Number of events: 3337
+
+Splitting data...
+Data splits:
+  Train: 2669 samples (80.0%)
+  Val:   668 samples (20.0%)
+
+DataLoader created:
+  Train batches: 84
+  Val batches: 21
+
+Initializing model...
+Total parameters: 1,206,316
+Trainable parameters: 1,206,316
+
+Starting training...
+Device: cuda
+Number of epochs: 30
+------------------------------------------------------------
+Epoch [1/30]
+  Train Loss: 1.0588 | Train Acc: 55.75%
+  Val Loss:   0.7090 | Val Acc:   61.53%
+------------------------------------------------------------
+Epoch [2/30]
+  Train Loss: 0.7081 | Train Acc: 58.34%
+  Val Loss:   0.6699 | Val Acc:   61.53%
+------------------------------------------------------------
+Epoch [3/30]
+  Train Loss: 0.6861 | Train Acc: 58.97%
+  Val Loss:   0.6731 | Val Acc:   61.53%
+------------------------------------------------------------
+Epoch [4/30]
+  Train Loss: 0.6793 | Train Acc: 60.13%
+  Val Loss:   0.6682 | Val Acc:   61.53%
+------------------------------------------------------------
+Epoch [5/30]
+  Train Loss: 0.6773 | Train Acc: 60.58%
+  Val Loss:   0.6728 | Val Acc:   61.53%
+------------------------------------------------------------
+Epoch [6/30]
+  Train Loss: 0.6577 | Train Acc: 62.53%
+  Val Loss:   0.6504 | Val Acc:   62.13%
+------------------------------------------------------------
+Epoch [7/30]
+  Train Loss: 0.6454 | Train Acc: 63.66%
+  Val Loss:   0.6180 | Val Acc:   67.07%
+------------------------------------------------------------
+Epoch [8/30]
+  Train Loss: 0.6353 | Train Acc: 64.93%
+  Val Loss:   0.6193 | Val Acc:   64.82%
+------------------------------------------------------------
+Epoch [9/30]
+  Train Loss: 0.6340 | Train Acc: 66.20%
+  Val Loss:   0.6050 | Val Acc:   68.26%
+------------------------------------------------------------
+Epoch [10/30]
+  Train Loss: 0.6227 | Train Acc: 66.84%
+  Val Loss:   0.6082 | Val Acc:   66.77%
+------------------------------------------------------------
+Epoch [11/30]
+  Train Loss: 0.6151 | Train Acc: 66.95%
+  Val Loss:   0.6126 | Val Acc:   66.17%
+------------------------------------------------------------
+Epoch [12/30]
+  Train Loss: 0.6027 | Train Acc: 68.64%
+  Val Loss:   0.6392 | Val Acc:   66.47%
+------------------------------------------------------------
+Epoch [13/30]
+  Train Loss: 0.5991 | Train Acc: 68.49%
+  Val Loss:   0.6899 | Val Acc:   56.44%
+------------------------------------------------------------
+Epoch [14/30]
+  Train Loss: 0.5841 | Train Acc: 68.98%
+  Val Loss:   0.6211 | Val Acc:   65.42%
+------------------------------------------------------------
+Epoch [15/30]
+  Train Loss: 0.5908 | Train Acc: 69.84%
+  Val Loss:   0.6083 | Val Acc:   66.77%
+------------------------------------------------------------
+Epoch [16/30]
+  Train Loss: 0.5679 | Train Acc: 71.00%
+  Val Loss:   0.6065 | Val Acc:   67.96%
+------------------------------------------------------------
+Epoch [17/30]
+  Train Loss: 0.5593 | Train Acc: 71.60%
+  Val Loss:   0.7049 | Val Acc:   64.52%
+------------------------------------------------------------
+Epoch [18/30]
+  Train Loss: 0.5580 | Train Acc: 71.75%
+  Val Loss:   1.0247 | Val Acc:   47.75%
+------------------------------------------------------------
+Epoch [19/30]
+  Train Loss: 0.5446 | Train Acc: 73.81%
+  Val Loss:   0.7308 | Val Acc:   59.28%
+------------------------------------------------------------
+Epoch [20/30]
+  Train Loss: 0.5401 | Train Acc: 73.59%
+  Val Loss:   0.6048 | Val Acc:   68.71%
+------------------------------------------------------------
+Epoch [21/30]
+  Train Loss: 0.5221 | Train Acc: 74.97%
+  Val Loss:   0.7410 | Val Acc:   67.37%
+------------------------------------------------------------
+Epoch [22/30]
+  Train Loss: 0.5341 | Train Acc: 74.37%
+  Val Loss:   0.6092 | Val Acc:   67.96%
+------------------------------------------------------------
+Epoch [23/30]
+  Train Loss: 0.5103 | Train Acc: 75.72%
+  Val Loss:   0.6891 | Val Acc:   63.02%
+------------------------------------------------------------
+Epoch [24/30]
+  Train Loss: 0.4963 | Train Acc: 76.25%
+  Val Loss:   0.6397 | Val Acc:   67.51%
+------------------------------------------------------------
+Epoch [25/30]
+  Train Loss: 0.5074 | Train Acc: 76.81%
+  Val Loss:   0.6699 | Val Acc:   67.07%
+------------------------------------------------------------
+Epoch [26/30]
+  Train Loss: 0.4566 | Train Acc: 78.76%
+  Val Loss:   0.7563 | Val Acc:   60.63%
+------------------------------------------------------------
+Epoch [27/30]
+  Train Loss: 0.4691 | Train Acc: 78.23%
+  Val Loss:   0.8374 | Val Acc:   63.92%
+------------------------------------------------------------
+Epoch [28/30]
+  Train Loss: 0.4533 | Train Acc: 79.96%
+  Val Loss:   0.6958 | Val Acc:   63.77%
+------------------------------------------------------------
+Epoch [29/30]
+  Train Loss: 0.4621 | Train Acc: 78.01%
+  Val Loss:   0.7884 | Val Acc:   62.72%
+------------------------------------------------------------
+Epoch [30/30]
+  Train Loss: 0.4396 | Train Acc: 81.19%
+  Val Loss:   0.7811 | Val Acc:   65.87%
+------------------------------------------------------------
+
+Training complete!
+Final validation accuracy: 65.87%
+
+Saving model to soccer_event_model.pkl...
+✓ Model saved to soccer_event_model.pkl
+✓ Training curves saved to training_curves.png
+
+============================================================
+Training pipeline complete!
+============================================================
+
+============================================================
+Training job completed!
+============================================================
